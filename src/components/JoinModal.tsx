@@ -1,6 +1,7 @@
 import React from 'react';
-import { X, MessageSquare, Send, CheckCircle2, Cpu, ArrowRight } from 'lucide-react';
+import { X, MessageSquare, Send, CheckCircle2, ArrowRight } from 'lucide-react';
 import type { WebsiteSettings } from '../types';
+import logoImg from '../assets/logo.png';
 
 interface JoinModalProps {
   isOpen: boolean;
@@ -28,9 +29,11 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose, settings 
 
         {/* Modal Header */}
         <div className="text-center mb-6">
-          <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-[#2563EB] to-[#7C3AED] mx-auto flex items-center justify-center text-white shadow-lg shadow-blue-500/25 mb-3">
-            <Cpu className="w-6 h-6 text-cyan-300" />
-          </div>
+          <img
+            src={logoImg}
+            alt="TechTattva Logo"
+            className="w-12 h-12 rounded-2xl object-cover shadow-lg shadow-blue-500/25 mx-auto mb-3"
+          />
           <h2 className="text-2xl font-extrabold font-heading text-[#0B1B3A]">
             Join Tech<span className="text-[#2563EB]">Tattva</span>
           </h2>
