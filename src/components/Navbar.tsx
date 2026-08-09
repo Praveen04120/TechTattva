@@ -50,15 +50,15 @@ export const Navbar: React.FC<NavbarProps> = ({
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
-          {/* Logo */}
+          {/* Official TechTattva Logo & Branding */}
           <button
             onClick={() => handleNavClick('home')}
             className="flex items-center gap-3 group text-left focus:outline-none"
           >
             <img
               src={logoImg}
-              alt="TechTattva Community Logo"
-              className="w-10 h-10 object-contain rounded-xl shadow-md shadow-blue-500/20 group-hover:scale-105 transition-transform"
+              alt="TechTattva Official Logo"
+              className="h-11 w-11 object-cover rounded-xl shadow-md shadow-blue-500/25 border border-blue-500/20 group-hover:scale-105 transition-transform"
             />
             <div>
               <span className="text-xl font-extrabold tracking-tight font-heading text-[#0B1B3A] flex items-center gap-1">
